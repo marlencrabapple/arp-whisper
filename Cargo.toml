@@ -1,6 +1,6 @@
 [package]
 name = "arp-whisper"
-version = "0.1.2"
+version = "0.1.3"
 edition = "2021"
 include = ["src/**/*", "Cargo.toml", "README.md", "LICENCE"]
 homepage = "https://github.com/FacundoAcevedo/arp-whisper.git"
@@ -26,3 +26,4 @@ features = ["timestamps"]
 log = "0.4.18"
 pnet = "0.34.0"
 rust-ini = "0.20.0"
+
